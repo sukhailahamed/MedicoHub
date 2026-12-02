@@ -1,0 +1,7 @@
+<svg width="217" height="46" viewBox="0 0 217 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="46" height="46" rx="12" fill="#1B365D"/>
+  <rect x="3" y="3" width="40" height="40" rx="10" fill="#005A9C"/>
+  <path d="M20 11C20 9.89543 20.8954 9 22 9H24C25.1046 9 26 9.89543 26 11V20H35C36.1046 20 37 20.8954 37 22V24C37 25.1046 36.1046 26 35 26H26V35C26 36.1046 25.1046 37 24 37H22C20.8954 37 20 36.1046 20 35V26H11C9.89543 26 9 25.1046 9 24V22C9 20.8954 9.89543 20 11 20H20V11Z" fill="#A0E0EF"/>
+  <circle cx="35.5" cy="10.5" r="3.5" fill="#60C1E5"/>
+  <text x="58" y="32" fill="#1B365D" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26" font-weight="700" letter-spacing="-0.5">Medico<tspan fill="#005A9C">Hub</tspan></text>
+</svg>
